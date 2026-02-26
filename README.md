@@ -1,4 +1,4 @@
-## Prazer, bem-vindo ao meu Github! 
+## Olá, seja bem-vindo ✌️ 
 
 - 🌱 Pós Graduando em Engenharia de Software pela PUCRIO
 - 📫 Contate-me em: talesleopoldinobr@gmail.com
